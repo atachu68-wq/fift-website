@@ -1,0 +1,30 @@
+.gold{
+    display: flex;
+    background-color: yellow;
+    height: 220px;
+    width: 60%;
+    overflow-x: hidden;
+}
+.me{
+    display: flex;
+
+}
+img{
+    width: 200px;
+    height: 200px;
+}
+.fa-less-than{
+    color: yellow;
+    font-size: 30px;
+    font-weight: 900;
+    position: relative;
+    bottom: 150px;
+}
+.fa-greater-than{
+    color: yellow;
+    font-size: 30px;
+    font-weight: 900;
+    position: relative;
+    bottom: 150px;
+    left: 650px;
+}
